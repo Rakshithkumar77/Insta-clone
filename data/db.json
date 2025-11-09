@@ -1,0 +1,144 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "john_doe",
+        "profile_pic": "https://images.unsplash.com/photo-1502685104226-ee32379fefbe"
+      },
+      "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb",
+      "caption": "Beautiful sunset 🌅 #Nature",
+      "likes": 120,
+      "comments": [
+        {
+          "user": "alice_wonder",
+          "comment": "Wow! Amazing shot! 📸"
+        },
+        {
+          "user": "mark_92",
+          "comment": "Where is this place?"
+        }
+      ],
+      "profile_link": "https://www.google.com/search?tbm=isch&q=john+doe",
+      "timestamp": "2025-02-11T14:30:00Z"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "emma_stone",
+        "profile_pic": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e"
+      },
+      "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      "caption": "Weekend mood 🏖️ #BeachLife",
+      "likes": 234,
+      "comments": [
+        {
+          "user": "john_doe",
+          "comment": "Looks relaxing!"
+        },
+        {
+          "user": "linda_k",
+          "comment": "Wish I was there 😍"
+        }
+      ],
+      "profile_link": "https://www.google.com/search?tbm=isch&q=emma+stone",
+      "timestamp": "2025-03-05T10:15:00Z"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "mike_travel",
+        "profile_pic": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde"
+      },
+      "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb",
+      "caption": "Adventure time! 🏔️ #Hiking",
+      "likes": 98,
+      "comments": [
+        {
+          "user": "sara_lee",
+          "comment": "Epic view! 🔥"
+        },
+        {
+          "user": "emma_stone",
+          "comment": "So cool!"
+        }
+      ],
+      "profile_link": "https://www.google.com/search?tbm=isch&q=mike+travel",
+      "timestamp": "2025-03-10T09:00:00Z"
+    }
+  ],
+  "profile": {
+    "id": 101,
+    "username": "leo _das",
+    "profile_pic": "https://cdna.artstation.com/p/assets/images/images/021/935/626/large/irina-nikiforova-purple.jpg?1573507084"
+  },
+  "suggestion": [
+    {
+      "id": "101",
+      "username": "john_doe",
+      "profile_pic": "https://images.unsplash.com/photo-1502685104226-ee32379fefbe"
+    },
+    {
+      "id": "102",
+      "username": "emma_stone",
+      "profile_pic": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e"
+    },
+    {
+      "id": "103",
+      "username": "mike_travel",
+      "profile_pic": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde"
+    },
+    {
+      "id": "104",
+      "username": "mike_das",
+      "profile_pic": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde"
+    },
+    {
+      "id": "105",
+      "username": "leo_travel",
+      "profile_pic": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde"
+    }
+  ],
+  "story": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "john_doe",
+        "profile_pic": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRTUV9XVfVHMyKRstnciVyILKOl0Nmm8Zfypn3KBRgWf31xUbFnHc6D2DKA7PQ1q6iY2E&usqp=CAU"
+      },
+      "image": "/src/assets/a.jpg"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "emma_stone",
+        "profile_pic": "https://cdna.artstation.com/p/assets/images/images/021/935/626/large/irina-nikiforova-purple.jpg?1573507084"
+      },
+      "image": "/src/assets/bm.jpg"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "mike_travel",
+        "profile_pic": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde"
+      },
+      "image": "/src/assets/images.jpg"
+    }
+  ],
+  "followers": [
+    {
+      "id": "102",
+      "username": "emma_stone"
+    },
+    {
+      "id": "101",
+      "username": "john_doe"
+    }
+  ]
+}
